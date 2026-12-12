@@ -28,5 +28,5 @@ Standardmäßig nur von diesem PC aus erreichbar (`127.0.0.1`); auf Wunsch im ga
 
 ## Webhook (ntfy, Discord, Home Assistant)
 
-*Einstellungen → Alarme → Webhook*: Adresse eintragen und mit **Testen** prüfen; die Antwort des Dienstes erscheint daneben.
+*Einstellungen → Benachrichtigungen → Webhook (optional)*: Adresse eintragen und mit **Testen** prüfen; die Antwort des Dienstes erscheint daneben.
 Alarme und Ausfall-Meldungen gehen dann zusätzlich an diese Adresse. Die Webhook-Adresse wird nie exportiert.

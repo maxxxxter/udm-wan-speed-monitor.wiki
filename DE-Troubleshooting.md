@@ -21,11 +21,11 @@ Die UDM hat eine Weile nicht geantwortet (Netz weg, UDM startet neu, Zugangsdate
 Unter *Einstellungen → Anzeige* prüfen, ob sie ausgeblendet ist. Neue Leitungen erscheinen automatisch, sobald die UDM sie meldet.
 
 **Autostart funktioniert nicht.**
-In den Einstellungen Autostart einmal aus- und wieder einschalten und speichern. Im Task-Manager unter *Autostart-Apps* prüfen, ob der Eintrag aktiviert ist.
+Unter *Einstellungen → System* „Mit Windows starten“ einmal aus- und wieder einschalten und speichern. Im Task-Manager unter *Autostart-Apps* prüfen, ob der Eintrag aktiviert ist.
 
 **Speedtest weicht vom Browser ab.**
 Der Speedtest läuft auf der UDM selbst und misst die ganze Leitung; laden andere Geräte mit, rechnet die App deren Verkehr heraus.
 
 **Problem melden.**
-*Einstellungen → Diagnose exportieren* erzeugt eine Datei ohne Passwörter und Schlüssel. Bitte mit einer kurzen Beschreibung als
+*Einstellungen → System → Diagnose speichern …* erzeugt eine Datei ohne Passwörter und Schlüssel. Bitte mit einer kurzen Beschreibung als
 [Issue](https://github.com/maxxxxter/udm-wan-speed-monitor/issues) anhängen.

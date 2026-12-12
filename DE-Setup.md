@@ -31,9 +31,9 @@ Siehe [Fehlerbehebung](DE-Troubleshooting).
 
 | Seite | Was |
 |---|---|
-| Anzeige | Sprache (11 Sprachen), Theme, Einheiten, sichtbare Leitungen, eigene Namen je WAN |
+| Anzeige | Sprache (11 Sprachen), Theme, Einheiten, sichtbare Leitungen, eigene Namen je WAN, minimiert starten |
 | Tarif und Volumen | gebuchte Bandbreite je Leitung (für „87 % von 1 Gbit/s“ und die Tarif-Linie), Monatslimit, Abrechnungstag |
-| Alarme | Download zu niedrig, Ping zu hoch, Paketverlust; Pause zwischen Alarmen; Webhook |
-| Allgemein | Autostart mit Windows, minimiert starten, Update-Prüfung |
+| Benachrichtigungen | Download zu niedrig, Ping zu hoch, Paketverlust; Pause zwischen Alarmen; Webhook |
+| System | Mit Windows starten (Autostart), Update-Prüfung, Einstellungen exportieren/importieren, Diagnose speichern |
 
-Einstellungen aus Version 1.x werden beim ersten Start automatisch übernommen. Über *Einstellungen exportieren/importieren* lassen sie sich auf einen anderen PC übertragen – ohne Passwörter, API-Schlüssel und Webhook-Adresse.
+Einstellungen aus Version 1.x werden beim ersten Start automatisch übernommen. Über *Einstellungen → System → Einstellungen exportieren … / importieren …* lassen sie sich auf einen anderen PC übertragen – ohne Passwörter, API-Schlüssel und Webhook-Adresse.
