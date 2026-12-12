@@ -2,7 +2,7 @@
 
 # テーマ
 
-**組み込みテーマ 8 種類:** UniFi（標準）、Silberpfeil、Neon、Graphit、Hell、Hoher Kontrast、Terminal、Hacker（文字の雨はオフにできます）。
+**組み込みテーマ 9 種類:** UniFi（標準）、Silberpfeil、Neon、Graphit、Hell、Hoher Kontrast、Terminal、Hacker（文字の雨はオフにできます）。 さらに radler-labs.de と同じ見た目の **Radler Labs**（Martian Mono フォント同梱）。
 必要に応じて、テーマを Windows のライト / ダークモードに合わせることもできます。
 
 ## テーマエディター

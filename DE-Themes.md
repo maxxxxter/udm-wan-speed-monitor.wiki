@@ -2,7 +2,7 @@
 
 # Themes
 
-**8 eingebaute Themes:** UniFi (Standard), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal und Hacker (mit abschaltbarem Zeichenregen).
+**9 eingebaute Themes:** UniFi (Standard), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal und Hacker (mit abschaltbarem Zeichenregen). Dazu **Radler Labs** im Look von radler-labs.de, mit mitgelieferter Schrift Martian Mono.
 Auf Wunsch folgt das Theme dem hellen oder dunklen Modus von Windows.
 
 ## Theme-Editor

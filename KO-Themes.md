@@ -2,7 +2,7 @@
 
 # 테마
 
-**기본 테마 8종:** UniFi(기본), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal, Hacker(문자 비는 끌 수 있음).
+**기본 테마 9종:** UniFi(기본), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal, Hacker(문자 비는 끌 수 있음). 또한 radler-labs.de 디자인의 **Radler Labs**(Martian Mono 글꼴 포함).
 원하면 테마가 Windows의 라이트/다크 모드를 따르도록 할 수 있습니다.
 
 ## 테마 편집기

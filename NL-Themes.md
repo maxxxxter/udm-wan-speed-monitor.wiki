@@ -2,7 +2,7 @@
 
 # Thema's
 
-**8 ingebouwde thema's:** UniFi (standaard), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal en Hacker (met uitschakelbare tekenregen).
+**9 ingebouwde thema's:** UniFi (standaard), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal en Hacker (met uitschakelbare tekenregen). Plus **Radler Labs** in de stijl van radler-labs.de, met het meegeleverde lettertype Martian Mono.
 Als je wilt, volgt het thema de lichte of donkere modus van Windows.
 
 ## Thema-editor

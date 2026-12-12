@@ -2,7 +2,7 @@
 
 # Thèmes
 
-**8 thèmes intégrés :** UniFi (par défaut), Silberpfeil, Neon, Graphit, Hell (clair), Hoher Kontrast (contraste élevé), Terminal et Hacker (avec pluie de caractères désactivable).
+**9 thèmes intégrés :** UniFi (par défaut), Silberpfeil, Neon, Graphit, Hell (clair), Hoher Kontrast (contraste élevé), Terminal et Hacker (avec pluie de caractères désactivable). Et **Radler Labs**, au style de radler-labs.de, avec la police Martian Mono fournie.
 Si tu le souhaites, le thème suit le mode clair ou sombre de Windows.
 
 ## Éditeur de thèmes

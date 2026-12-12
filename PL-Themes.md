@@ -2,7 +2,7 @@
 
 # Motywy
 
-**8 wbudowanych motywów:** UniFi (domyślny), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal i Hacker (z wyłączanym deszczem znaków).
+**9 wbudowanych motywów:** UniFi (domyślny), Silberpfeil, Neon, Graphit, Hell, Hoher Kontrast, Terminal i Hacker (z wyłączanym deszczem znaków). Do tego **Radler Labs** w stylu radler-labs.de, z dołączoną czcionką Martian Mono.
 Jeśli chcesz, motyw może podążać za jasnym lub ciemnym trybem Windows.
 
 ## Edytor motywów

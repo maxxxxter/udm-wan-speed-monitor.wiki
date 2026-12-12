@@ -2,7 +2,7 @@
 
 # Themes
 
-**8 built-in themes:** UniFi (default), Silberpfeil, Neon, Graphit, Hell (light), Hoher Kontrast (high contrast), Terminal and Hacker (with character rain you can turn off).
+**9 built-in themes:** UniFi (default), Silberpfeil, Neon, Graphit, Hell (light), Hoher Kontrast (high contrast), Terminal and Hacker (with character rain you can turn off). Plus **Radler Labs** in the look of radler-labs.de, with the bundled Martian Mono font.
 If you like, the theme follows Windows light or dark mode.
 
 ## Theme editor

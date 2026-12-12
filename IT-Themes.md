@@ -2,7 +2,7 @@
 
 # Temi
 
-**8 temi integrati:** UniFi (predefinito), Silberpfeil, Neon, Graphit, Hell (chiaro), Hoher Kontrast (contrasto elevato), Terminal e Hacker (con pioggia di caratteri disattivabile).
+**9 temi integrati:** UniFi (predefinito), Silberpfeil, Neon, Graphit, Hell (chiaro), Hoher Kontrast (contrasto elevato), Terminal e Hacker (con pioggia di caratteri disattivabile). In più **Radler Labs**, nello stile di radler-labs.de, con il font Martian Mono incluso.
 Se vuoi, il tema segue la modalità chiara o scura di Windows.
 
 ## Editor dei temi

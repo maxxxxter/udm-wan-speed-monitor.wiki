@@ -2,7 +2,7 @@
 
 # 主題
 
-**8 種內建主題：** UniFi（預設）、Silberpfeil、Neon、Graphit、Hell、Hoher Kontrast、Terminal 與 Hacker（字元雨可以關閉）。
+**9 種內建主題：** UniFi（預設）、Silberpfeil、Neon、Graphit、Hell、Hoher Kontrast、Terminal 與 Hacker（字元雨可以關閉）。 另有 radler-labs.de 風格的 **Radler Labs**（內附 Martian Mono 字型）。
 你也可以讓主題跟隨 Windows 的淺色或深色模式。
 
 ## 主題編輯器
